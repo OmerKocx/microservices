@@ -2,7 +2,7 @@ services:
   postgresql:
     container_name: postgresql
     image: postgres
-    platform: linux/arm64 # M4 işlemcin için en iyisi bu
+    platform: linux/arm64
     environment:
       POSTGRES_USER: alibou
       POSTGRES_PASSWORD: alibou
@@ -36,7 +36,7 @@ services:
     ports:
       - "9411:9411"
     networks:
-      - microservice_net # Hepsini aynı ağa topladım ki kafalar karışmasın
+      - microservice_net
 
 networks:
   microservice_net:
